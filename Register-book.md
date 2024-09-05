@@ -1,8 +1,8 @@
 # Description
-Endpoint to retrieve all the available books
+Endpoint to register book
 
 # URL
-**HTTP Method: GET**
+**HTTP Method: POST**
 ```url
 <YOUR_DOMAIN_NAME>:<PORT_NUMBER>/api/books
 ```
