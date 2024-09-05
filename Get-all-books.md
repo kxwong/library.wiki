@@ -1,5 +1,5 @@
 # Description
-Endpoint to register book
+Endpoint to retrieve all the available books
 
 # URL
 **HTTP Method: POST**
