@@ -2,7 +2,7 @@
 Endpoint to retrieve all the available books
 
 # URL
-**HTTP Method: POST**
+**HTTP Method: GET**
 ```url
 <YOUR_DOMAIN_NAME>:<PORT_NUMBER>/api/books
 ```
