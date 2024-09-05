@@ -42,7 +42,7 @@ Endpoint to register book
 <tr><td>When ISBN is not provided in the payload or null/empty value given</td><td>500 Internal Server Error</td><td>ISBN must not be null or empty</td></tr>
 <tr><td>When Title is not provided in the payload or null/empty value given</td><td>500 Internal Server Error</td><td>Title must not be null or empty</td></tr>
 <tr><td>When Author is not provided in the payload or null/empty value given</td><td>500 Internal Server Error</td><td>Author must not be null or empty</td></tr>
-<tr><td>When ISBN of book is duplicate with other existed book yet has different title or author from recorded</td><td>409 Conflict</td><td>Book with ISBN [<ISBN_OF_BOOK>] must have the same title and author </td></tr>
+<tr><td>When ISBN of book is duplicate with other existed book yet has different title or author from recorded</td><td>409 Conflict</td><td>Book with ISBN [{ISBN_OF_BOOK}] must have the same title and author </td></tr>
 </tbody>
 </table>
 
