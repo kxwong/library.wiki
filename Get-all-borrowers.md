@@ -1,5 +1,5 @@
 # Description
-Endpoint to retrieve all the available books
+Endpoint to retrieve all the borrowers
 
 # URL
 **HTTP Method: GET**
